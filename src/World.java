@@ -10,6 +10,6 @@ public class World {
         // TODO: Populate grid[r][c] using BlockType.pack(...)
         // Start simple (random blocks), then upgrade later if desired
 
-        int exampleBlock = BlockType.pack(BlockType.TYPE_A, false, 0);
+        int exampleBlock = Block.pack(Block.TYPE_A, false, 0);
     }
 }

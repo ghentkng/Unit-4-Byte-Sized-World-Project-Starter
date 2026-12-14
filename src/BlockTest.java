@@ -1,4 +1,4 @@
-public class BlockTypeTest {
+public class BlockTest {
 
     void testPackAndUnpack() {
         //TODO

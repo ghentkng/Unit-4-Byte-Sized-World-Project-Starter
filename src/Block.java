@@ -6,7 +6,7 @@
  * 3. Update the pack() method to combine all fields into a single 32-bit int.
  * 4. Add getter methods for all bit fields and setter methods for fields that are mutable (changable)
  */
-public enum BlockType {
+public enum Block {
 
     // TODO: Replace these with your own tile types and ASCII symbols or image names
     EMPTY('.'),
@@ -16,7 +16,7 @@ public enum BlockType {
 
     public final char symbol;
 
-    BlockType(char symbol) {
+    Block(char symbol) {
         this.symbol = symbol;
     }
 
@@ -40,17 +40,17 @@ public enum BlockType {
     /**
      * Packs all per-cell properties into a single 32-bit int.
      */
-    public static int pack(BlockType type, boolean flag, int value) {
+    public static int pack(Block type, boolean flag, int value) {
         //TODO
         return -1;
     }
 
-    public static BlockType getType(int cell) {
+    public static Block getType(int cell) {
         //TODO
         return null;
     }
 
-    public static int setType(int cell, BlockType newType) {
+    public static int setType(int cell, Block newType) {
         //TODO
         return -1;
     }
